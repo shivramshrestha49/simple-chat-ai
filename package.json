@@ -4,7 +4,7 @@
   "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "tsx --env-file=.env src/basic_chat/index.ts",
+    "start": "tsx --env-file=.env src/flight_assistance/index.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
